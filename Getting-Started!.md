@@ -16,16 +16,28 @@ To import data from supported sources follow these steps:
 * Click on the checkbox of the respective data source to activate it
 * Put the data path to the file containing the data in the text field below the checkbox.
 * You can add multiple files by using the ";" as delimiter.
+* (Optional) Specify a time frame for the imported data (other data will be droped).
 * Click on "Import"
 
 ![import-screenshot](https://github.com/OpenDiabetes/OpenDiabetesVault/blob/master/doc/import-screenshot.png)
 
+You can add your own exporter by extending the handleButtonImport method within the MainGuiController class.
+
 ### Processing Data
-To test processing steps, you have to add the code at the MainGuiController.java file, inside the handleButtonProcessing method.
+To test processing steps, you have to add the code to the handleButtonProcessing method within the MainGuiController.
 After recompilation you can click the "Test Processing" button on the Export tab.
 
 ### Export Data
+To import data from supported sources follow these steps:
+* Go to the "Export" tab
+* Click on the checkbox of the respective exporter to activate it
+* Put the data path to the export folder.
+* (Optional) Specify a time frame for the exported data (other data will note be written).
+* Click on "Export"
+
 ![export-screenshot](https://github.com/OpenDiabetes/OpenDiabetesVault/blob/master/doc/export-screenshot.png)
+
+You can add your own exporter by extending the handleButtonExportClicked method within the MainGuiController class.
 
 ## CLI
 Command line is not available yet.
