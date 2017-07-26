@@ -17,6 +17,7 @@ To import data from supported sources follow these steps:
 * Put the data path to the file containing the data in the text field below the checkbox.
 * You can add multiple files by using the ";" as delimiter.
 * Click on "Import"
+
 ![import-screenshot](https://github.com/OpenDiabetes/OpenDiabetesVault/blob/master/doc/import-screenshot.png)
 
 ### Processing Data
