@@ -11,9 +11,17 @@ The workflow is pretty straight forward:
 * Export data for plotting or other applications
 
 ### Import Data
+To import data from supported sources follow these steps:
+* Go to the "Import" tab
+* Click on the checkbox of the respective data source to activate it
+* Put the data path to the file containing the data in the text field below the checkbox.
+* You can add multiple files by using the ";" as delimiter.
+* Click on "Import"
 ![import-screenshot](https://github.com/OpenDiabetes/OpenDiabetesVault/blob/master/doc/import-screenshot.png)
 
 ### Processing Data
+To test processing steps, you have to add the code at the MainGuiController.java file, inside the handleButtonProcessing method.
+After recompilation you can click the "Test Processing" button on the Export tab.
 
 ### Export Data
 ![export-screenshot](https://github.com/OpenDiabetes/OpenDiabetesVault/blob/master/doc/export-screenshot.png)
