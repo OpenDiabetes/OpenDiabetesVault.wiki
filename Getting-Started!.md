@@ -1,4 +1,7 @@
 After compiling the program, you may start the GUI application to get a first impression.
+Alternatively, you may check the command line interface. 
+
+After converting the data from the different sources to the ODV-CSV format, you can visualize your data with the plotting script.
 
 ## GUI
 The GUI is written in Java FX and therefore should work similar on every operating system.
@@ -16,7 +19,17 @@ The workflow is pretty straight forward:
 ## CLI
 Command line is not available yet.
 
-## Library
-The core functionality is implemented within the engine sub-project. 
-You may use this as library for your application.
-Please refer to the [cotntirbute](https://github.com/OpenDiabetes/OpenDiabetesVault/wiki/Contribute) page for more information.
+## Plot
+You can visualize data contained in the ODV-CSV by using the plotting script. 
+We use python for creating the graphics and some LaTeX files.
+With the pdflatex compiler you can create reports from the generated files.
+
+```
+cd plot/dist/plot
+rm -rf ./out
+mkdir out
+./plot -h
+./plot -f /PATH/TO/YOUR/FILE -d -l -o ./out
+cd out
+pdflatex report.tex
+´´´
