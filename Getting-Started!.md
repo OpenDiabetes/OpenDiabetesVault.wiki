@@ -11,10 +11,12 @@ The workflow is pretty straight forward:
 * Export data for plotting or other applications
 
 ### Import Data
+![import-screenshot](https://github.com/OpenDiabetes/OpenDiabetesVault/blob/master/doc/import-screenshot.png)
 
 ### Processing Data
 
 ### Export Data
+![export-screenshot](https://github.com/OpenDiabetes/OpenDiabetesVault/blob/master/doc/export-screenshot.png)
 
 ## CLI
 Command line is not available yet.
