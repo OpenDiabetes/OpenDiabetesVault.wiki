@@ -27,6 +27,8 @@ You can add your own exporter by extending the handleButtonImport method within 
 To test processing steps, you have to add the code to the handleButtonProcessing method within the MainGuiController.
 After recompilation you can click the "Test Processing" button on the Export tab.
 
+For more structured working we suggest you implement unit tests for your finished processing implementations. Refer to the [respective Wiki page](https://github.com/OpenDiabetes/OpenDiabetesVault/wiki/Unit-Testing) for more thoughts on that.
+
 ### Export Data
 To import data from supported sources follow these steps:
 * Go to the "Export" tab
