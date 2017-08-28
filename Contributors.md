@@ -8,7 +8,7 @@ Jens Heuschkel
 Jens Heuschkel
 
 ### Data Visualization
-Jens Heuschkel
+Jens Heuschkel  
 Philipp Thomasberger
 
 ### Data Gathering
