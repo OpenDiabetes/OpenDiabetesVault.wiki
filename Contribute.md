@@ -19,7 +19,7 @@ If you experience wrong behavior of the program, it would be nice if you report 
 Therefore, open an issue with the title "BUG: <name>".
 Please think about a good describing title. 
 The report should contain the steps you did to trigger the bug.
-This should be reproduziere.
+The error should be reproducible by the provided steps in your report.
 Mostly it is helpful if you add the log files and you input/output data set.
 
 ### Industry
