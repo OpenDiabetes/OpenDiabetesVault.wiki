@@ -2,26 +2,11 @@ Here we list the people who already contributed to this project as part of their
 We like to thank them for their great work!
 
 (ordered by last name)
-* Angel Adrian Aponte
-* Lucas Buschlinger
 * Ankush Chikhale
-* Magnus Gärtner
-* Gizem Güleşir
-* Markus Henkel
-* Sebastian Hennig
 * Jens Heuschkel
 * Niklas Kopyciok
-* Gia Han Tina Lu
 * Babar Rehman
-* Daniel Peter Roßkopf
-* Daniel Schäfer
-* Julian Schwind
-* Albert Slawik
-* Martin Steil
 * Philipp Thomasberger
-* Timm Welz
-* Jörg Wöckener
-* Kai Worsch
 
 ### Buy us a beer :)
 You are always welcome to support our work by donating a small tip.
