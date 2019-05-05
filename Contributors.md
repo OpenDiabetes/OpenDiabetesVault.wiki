@@ -4,6 +4,7 @@ We like to thank them for their great work!
 (ordered by last name)
 * Ankush Chikhale
 * Jens Heuschkel
+* Sebastian Kauschke
 * Niklas Kopyciok
 * Babar Rehman
 * Philipp Thomasberger
