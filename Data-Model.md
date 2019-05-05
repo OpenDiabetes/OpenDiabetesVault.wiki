@@ -1,4 +1,4 @@
-Measurable data is organized in a key-value like "VaultEntry" structure.
+Measurable data is organized in a key-value like structure, called "VaultEntry".
 Depending on the "VaultEntryType" an enty may contain different values.
 The table below shows the structure for the different types.
 
