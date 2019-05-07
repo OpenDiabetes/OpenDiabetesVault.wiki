@@ -3,7 +3,7 @@ This document describes the envisioned workflow and the required steps to make i
 
 ## Start Using OpenDiabetesVault
 
-## Start Coding your required Features
+## Start Coding Features
 
 ## Further Steps
 You may want to visualize your data.
