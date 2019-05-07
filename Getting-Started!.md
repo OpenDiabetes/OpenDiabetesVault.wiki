@@ -8,5 +8,5 @@ This document describes the envisioned workflow and the required steps to make i
 ## Further Steps
 You may want to visualize your data.
 Therefore, we provide a plot script to plot data in the VaultEntry format.
-[Bring me to the plot script!] (https://github.com/OpenDiabetes/OpenDiabetesVault-plot)
+[Bring me to the plot script!](https://github.com/OpenDiabetes/OpenDiabetesVault-plot)
 
