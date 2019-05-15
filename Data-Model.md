@@ -6,7 +6,7 @@ The table below shows the structure for the different types.
 |---------------------------|----------------|----------|-------------------------------------|-------------------|--------------------|-------------------------|
 | BOLUS_NORMAL              | Event          | y        | Amount I/E                          | n                 |                    |                         |
 | BOLUS_SQUARE              | Event          | y        | Amount I/E                          | y                 | Double             | Duration s              |
-| BASAL_PROFILE             | Event          | y        | Amount I/E                          | n                 |                    |                         |
+| BASAL_PROFILE             | TimeSeries     | y        | Amount I/E                          | n                 |                    |                         |
 | BASAL_TEMP                | Event          | y        | Amount I/E                          | y                 | Double             | Duration s              |
 | EXERCISE_MANUAL           | Event          | y        | Duration s                          | n                 |                    |                         |
 | EXERCISE_OTHER            | Event          | y        | Duration s                          | n                 |                    |                         |
