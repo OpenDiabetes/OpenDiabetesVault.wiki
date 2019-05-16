@@ -1,5 +1,14 @@
+# Model
+We distinguish between three types of data:
+* *VaultEntry* for measurable data (from medical devices)
+* *RefinedVaultEntry* for compute-able data (from our algorithms and ML models)
+* *SliceEntry* for referencing a specific slice of a data set.
+
+# VaultEntry
 Measurable data is organized in a key-value like structure, called "VaultEntry".
-Depending on the "VaultEntryType" an enty may contain different values.
+Depending on the "VaultEntryType" an entry may contain different values.
+Data may be an event or a time series. 
+Time series entry occur in a regular time pattern, whereby events occur without an obvious temporal relation.
 The table below shows the structure for the different types.
 
 | VaultEntryType            | DataType       | HasValue | Value Reason                        | HasValueExtension | ValueExtensionType | ValueExtension Reason   |
@@ -55,3 +64,12 @@ The table below shows the structure for the different types.
 | BLOOD_PRESSURE            | Event          | y        | Pressure Systolic mmHg              | y                 | Double             | Pressure Diastolic mmHg |
 | TAG                       | Event          | n        |                                     | y                 | String             | Tag as String           |
 | REFINED_VAULT_ENTRY       | Other Datatype | depends  | depends                             | depends           | depends            | depends                 |
+
+# RefinedVaultEntry
+
+# SliceEntry
+A "SliceEntry" contains a timestamp and a duration to refer to a specific slice of data within a data set.
+
+## LabeledSliceEntry
+A "LabeledSliceEntry" contains in addition to the data of a "SliceEntry" a label.
+This is mainly used to label data for classification algorithms.
