@@ -67,6 +67,10 @@ The table below shows the structure for the different types.
 
 # RefinedVaultEntry
 
+| VaultEntryType            | DataType       | HasValue | Value Reason                        | HasValueExtension | ValueExtensionType | ValueExtension Reason   |
+|---------------------------|----------------|----------|-------------------------------------|-------------------|--------------------|-------------------------|
+| CGM_PREDICTION       | TimeSeries          | y        | temporal spacing of List etries  | y   | List<Double> | List of predicted CGM values |
+
 # SliceEntry
 A "SliceEntry" contains a timestamp and a duration to refer to a specific slice of data within a data set.
 
