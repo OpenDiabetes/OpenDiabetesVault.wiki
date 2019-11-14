@@ -23,7 +23,7 @@ The error should be reproducible by the provided steps in your report.
 Mostly it is helpful if you add the log files and you input/output data set.
 
 ### Industry
-If you are a industry partner and want to use our code or need some consulting from us, please contact us over our [website](http://www.opendiabetes.de).
+If you are an industry partner and want to use our code or need some consulting from us, please contact us over our [website](http://www.diabeatit.de).
 
 ### Buy us a beer :)
 You are always welcome to support our work by donation a small tip.
